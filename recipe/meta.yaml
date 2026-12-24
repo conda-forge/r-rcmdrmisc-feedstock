@@ -3,7 +3,7 @@
 
 package:
   name: r-rcmdrmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c4dd1f37c657c2ba706a57712aa22a652baa5aca4cc2c8221880b99ef31a351d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
